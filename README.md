@@ -1,7 +1,6 @@
 # hyperos-accessibility-fix
 
-[![KSU module repo](https://img.shields.io/badge/KSU%20module%20repo-black?style=flat&logo=android&logoColor=white&color=black)](https://modules.kernelsu.org/en/modules/hyperos-accessibility-fix/) [![Donate](https://img.shields.io/badge/Donate-black?style=flat&logo=ko-fi&logoColor=white&color=black)](https://ko-fi.com/chkndrp)
-[![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)
+[![KernelSU module repository](https://img.shields.io/badge/KernelSU%20module%20repository-black?style=flat&logo=android&logoColor=white&color=black)](https://modules.kernelsu.org/en/modules/hyperos-accessibility-fix/) [![Donate](https://img.shields.io/badge/Donate-black?style=flat&logo=ko-fi&logoColor=white&color=black)](https://ko-fi.com/chkndrp)
 
 Stop HyperOS from randomly disabling accessibility services
 
@@ -81,6 +80,8 @@ python build.py
 ## Installation:
 - [Download the module archive here](https://github.com/chkndrp/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip). There is also a [mirror at SourceForge](https://sourceforge.net/projects/hyperos-accessibility-fix/)
 - Flash it in magisk app, or using command line
+
+[![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)
 
 ## Requirements
 - HyperOS 1.0+ (or any A14+ system)
