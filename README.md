@@ -1,4 +1,8 @@
 # hyperos-accessibility-fix
+
+[![KSU module repo](https://img.shields.io/badge/KSU%20module%20repo-black?style=flat&logo=android&logoColor=white&color=black)](https://modules.kernelsu.org/en/modules/hyperos-accessibility-fix/) [![Donate](https://img.shields.io/badge/Donate-black?style=flat&logo=ko-fi&logoColor=white&color=black)](https://ko-fi.com/chkndrp)
+[![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)
+
 Stop HyperOS from randomly disabling accessibility services
 
 ## What's happening
