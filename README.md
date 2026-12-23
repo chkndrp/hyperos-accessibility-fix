@@ -59,12 +59,11 @@ And if the list doesn't match up, the changes are reverted instantly.
 - This background script also runs at `OOM` score `-800` to prevent `LMKD` from killing it in the background. And if it still gets killed under memory pressure,
 another (monitor) script (that runs at `-900`) is running in background to restart it (provided it didn't get killed aswell lol)
 
-## Note
-- When Ultra Battery Saver is turned on, the accessibility services will still keep running in the background
+## Notes
+- The 'Action' button of this module can be used to read module/monitor logs.
+- When Ultra Battery Saver is turned on, the accessibility services will still keep running in the background.
 - Force stopping an app via App Manager will not (permanently) remove it's accessibility permission anymore.
 So be careful at what you enable
-- You may ask why did i use background scripts and not `zygisk`/`xposed`. That's because these two frameworks cause
-a range of problems for me, so i decided to follow this no-requirement approach instead.
 
 ## How do i build this from source?
 Just run the build script at the root of the repo. The minimum requirement for this is `~python3.10`:
