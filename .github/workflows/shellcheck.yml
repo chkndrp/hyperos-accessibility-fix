@@ -3,7 +3,9 @@ name: ShellCheck
 on:
   push:
     paths:
-      - '**.sh'
+      - "**.sh"
+      - ".shellcheckrc"
+      - '.github/workflows/shellcheck.yml'
   pull_request:
 
 permissions:
