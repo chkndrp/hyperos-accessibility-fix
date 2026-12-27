@@ -3,10 +3,14 @@ name: ShellCheck
 on:
   push:
     paths:
-      - "**.sh"
+      - "**/*.sh"
       - ".shellcheckrc"
       - '.github/workflows/shellcheck.yml'
   pull_request:
+    paths:
+      - "**/*.sh"
+      - ".shellcheckrc"
+      - '.github/workflows/shellcheck.yml'
 
 permissions:
   contents: read
@@ -18,7 +22,7 @@ concurrency:
 jobs:
   shellcheck:
     name: Lint shell scripts
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     timeout-minutes: 5
     steps:
       - name: Check out repository
